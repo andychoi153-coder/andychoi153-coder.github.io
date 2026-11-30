@@ -15,6 +15,7 @@ permalink: /about/
 - **경제**: 금리·환율·산업 동향, 기술이 시장에 주는 영향
 
 ## 연락
+- CV: [이력 보기](/cv/)
 - LinkedIn: [daebok-choi](https://www.linkedin.com/in/daebok-choi)
 - GitHub: [andychoi153-coder](https://github.com/andychoi153-coder)
 - Google Scholar: [DaeBok Choi](https://scholar.google.com/citations?user=B54fgNAAAAAJ&hl=ko)

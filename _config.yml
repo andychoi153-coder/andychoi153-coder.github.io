@@ -27,6 +27,7 @@ header_pages:
   - series.md
   - tags.md
   - about.md
+  - cv.md
 
 # minima 소셜 링크 (선택)
 minima:
