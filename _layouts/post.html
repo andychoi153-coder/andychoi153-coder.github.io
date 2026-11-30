@@ -9,8 +9,6 @@ layout: default
       {%- assign idx = forloop.index0 -%}
     {%- endif -%}
   {%- endfor -%}
-  {%- assign prev_i = idx | minus: 1 -%}
-  {%- assign next_i = idx | plus: 1 -%}
 {%- endif -%}
 <article class="post h-entry" itemscope itemtype="http://schema.org/BlogPosting">
 
@@ -44,12 +42,18 @@ layout: default
       <li>{% if p.url == page.url %}<strong>{{ p.title | escape }}</strong>{% else %}<a href="{{ p.url | relative_url }}">{{ p.title | escape }}</a>{% endif %}</li>
       {%- endfor -%}
     </ol>
-    <p>
-      {%- if prev_i >= 0 -%}{%- assign pp = series_posts[prev_i] -%}← 이전 글: <a href="{{ pp.url | relative_url }}">{{ pp.title | escape }}</a><br>{%- endif -%}
-      {%- if next_i < series_posts.size -%}{%- assign np = series_posts[next_i] -%}다음 글 →: <a href="{{ np.url | relative_url }}">{{ np.title | escape }}</a>{%- endif -%}
-    </p>
   </nav>
   {%- endif %}
+
+
+  <nav class="post-nav">
+    <hr>
+    <p>
+      {%- if page.previous -%}← 이전 글: <a href="{{ page.previous.url | relative_url }}">{{ page.previous.title | escape }}</a>{%- endif -%}
+      {%- if page.previous and page.next -%}<br>{%- endif -%}
+      {%- if page.next -%}다음 글 →: <a href="{{ page.next.url | relative_url }}">{{ page.next.title | escape }}</a>{%- endif -%}
+    </p>
+  </nav>
 
   {%- if site.disqus.shortname -%}
     {%- include disqus_comments.html -%}
