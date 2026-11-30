@@ -18,6 +18,8 @@
       desc: AI 칩, 전력 수요
     - name: 토큰 이코노믹스
       desc: 토큰의 가격과 원가
+    - name: 금리·부동산
+      desc: 기준금리, 물가, 집값, 가계대출
 - group: 기타
   tags:
     - name: 블로그
