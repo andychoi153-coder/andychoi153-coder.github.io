@@ -2,11 +2,11 @@
 title: "vLLM으로 LLM 서빙하기 3편: GPU 가상화, 리소스 분할, 확장 가능한 배포"
 date: 2026-11-30 12:32:00 +0900
 categories: [tech]
-tags: [vLLM, LLM서빙, GPU, Kubernetes, MIG, 비용최적화]
+tags: [GPU·인프라, 성능·비용]
+series: vLLM 서빙
+series_order: 3
 description: "비싼 GPU를 여러 워크로드가 나눠 쓰는 방법(MIG, time-slicing, MPS)과, 트래픽에 맞춰 늘어나는 vLLM 배포 구조를 정리합니다."
 ---
-
-> 시리즈: [1편]({% post_url 2026-11-30-vllm-serving-01-production-architecture %}) → [2편 기초와 실행 환경]({% post_url 2026-11-30-vllm-serving-02-foundation %}) → **3편 GPU 가상화와 배포** → 4편 처리량과 지연 시간 → 5편 메모리와 비용 → 6편 운영
 
 ## 왜 지금 이 이야기인가
 

@@ -2,11 +2,11 @@
 title: "vLLM으로 LLM 서빙하기 6편: 부하 테스트, 핵심 지표, 모니터링, 안정성 설정"
 date: 2026-11-30 12:35:00 +0900
 categories: [tech]
-tags: [vLLM, LLM서빙, 모니터링, 부하테스트, Prometheus, 운영]
+tags: [운영, LLM 서빙]
+series: vLLM 서빙
+series_order: 6
 description: "LLM 서비스를 위한 부하 테스트 설계, 꼭 봐야 할 운영 지표, Prometheus·Grafana 기반 모니터링, 그리고 장애를 줄이는 안정성 설정을 정리합니다."
 ---
-
-> 시리즈: [1편]({% post_url 2026-11-30-vllm-serving-01-production-architecture %}) → [2편]({% post_url 2026-11-30-vllm-serving-02-foundation %}) → [3편]({% post_url 2026-11-30-vllm-serving-03-gpu-virtualization %}) → [4편]({% post_url 2026-11-30-vllm-serving-04-prefill-decode-batching %}) → [5편 메모리와 비용]({% post_url 2026-11-30-vllm-serving-05-kv-cache-cost %}) → **6편 운영**
 
 ## 왜 지금 이 이야기인가
 

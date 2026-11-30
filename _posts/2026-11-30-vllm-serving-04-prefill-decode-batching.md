@@ -2,11 +2,11 @@
 title: "vLLM으로 LLM 서빙하기 4편: Prefill·Decode, 배칭 전략, 성능 측정과 튜닝"
 date: 2026-11-30 12:33:00 +0900
 categories: [tech]
-tags: [vLLM, LLM서빙, 성능튜닝, 배칭, PD분리]
+tags: [LLM 서빙, 성능·비용]
+series: vLLM 서빙
+series_order: 4
 description: "LLM 추론의 두 단계인 Prefill과 Decode의 성질 차이, 둘을 분리하는 서빙, 배칭 전략, 그리고 성능을 재고 튜닝하는 방법을 정리합니다."
 ---
-
-> 시리즈: [1편]({% post_url 2026-11-30-vllm-serving-01-production-architecture %}) → [2편]({% post_url 2026-11-30-vllm-serving-02-foundation %}) → [3편 GPU 가상화와 배포]({% post_url 2026-11-30-vllm-serving-03-gpu-virtualization %}) → **4편 처리량과 지연 시간** → 5편 메모리와 비용 → 6편 운영
 
 ## 왜 지금 이 이야기인가
 

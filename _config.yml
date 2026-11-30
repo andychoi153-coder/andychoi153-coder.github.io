@@ -24,6 +24,7 @@ permalink: /:categories/:year/:month/:day/:title/
 header_pages:
   - categories/tech.md
   - categories/economy.md
+  - series.md
   - tags.md
   - about.md
 

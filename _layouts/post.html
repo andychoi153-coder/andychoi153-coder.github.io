@@ -1,0 +1,59 @@
+---
+layout: default
+---
+{%- comment -%} minima 기본 post 레이아웃 + 시리즈 안내·이전/다음 글·태그 {%- endcomment -%}
+{%- if page.series -%}
+  {%- assign series_posts = site.posts | where: "series", page.series | sort: "series_order" -%}
+  {%- for p in series_posts -%}
+    {%- if p.url == page.url -%}
+      {%- assign idx = forloop.index0 -%}
+    {%- endif -%}
+  {%- endfor -%}
+  {%- assign prev_i = idx | minus: 1 -%}
+  {%- assign next_i = idx | plus: 1 -%}
+{%- endif -%}
+<article class="post h-entry" itemscope itemtype="http://schema.org/BlogPosting">
+
+  <header class="post-header">
+    <h1 class="post-title p-name" itemprop="name headline">{{ page.title | escape }}</h1>
+    <p class="post-meta">
+      <time class="dt-published" datetime="{{ page.date | date_to_xmlschema }}" itemprop="datePublished">
+        {%- assign date_format = site.minima.date_format | default: "%b %-d, %Y" -%}
+        {{ page.date | date: date_format }}
+      </time>
+      {%- if page.tags.size > 0 %} ·
+        {% for tag in page.tags %}<a href="{{ '/tags/' | relative_url }}#{{ tag | slugify }}">#{{ tag }}</a> {% endfor -%}
+      {%- endif -%}</p>
+    {%- if page.series %}
+    <p class="post-meta series-box">
+      <a href="{{ '/series/' | relative_url }}#{{ page.series | slugify }}">{{ page.series }} 시리즈</a> {{ idx | plus: 1 }}/{{ series_posts.size }}
+    </p>
+    {%- endif %}
+  </header>
+
+  <div class="post-content e-content" itemprop="articleBody">
+    {{ content }}
+  </div>
+
+  {%- if page.series %}
+  <nav class="series-nav">
+    <hr>
+    <p><strong><a href="{{ '/series/' | relative_url }}#{{ page.series | slugify }}">{{ page.series }} 시리즈</a></strong></p>
+    <ol>
+      {%- for p in series_posts -%}
+      <li>{% if p.url == page.url %}<strong>{{ p.title | escape }}</strong>{% else %}<a href="{{ p.url | relative_url }}">{{ p.title | escape }}</a>{% endif %}</li>
+      {%- endfor -%}
+    </ol>
+    <p>
+      {%- if prev_i >= 0 -%}{%- assign pp = series_posts[prev_i] -%}← 이전 글: <a href="{{ pp.url | relative_url }}">{{ pp.title | escape }}</a><br>{%- endif -%}
+      {%- if next_i < series_posts.size -%}{%- assign np = series_posts[next_i] -%}다음 글 →: <a href="{{ np.url | relative_url }}">{{ np.title | escape }}</a>{%- endif -%}
+    </p>
+  </nav>
+  {%- endif %}
+
+  {%- if site.disqus.shortname -%}
+    {%- include disqus_comments.html -%}
+  {%- endif -%}
+
+  <a class="u-url" href="{{ page.url | relative_url }}" hidden></a>
+</article>

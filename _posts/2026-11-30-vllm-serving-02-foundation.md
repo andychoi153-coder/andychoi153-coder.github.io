@@ -2,11 +2,11 @@
 title: "vLLM으로 LLM 서빙하기 2편: vLLM 구조부터 Docker·Kubernetes 위 첫 API 서빙까지"
 date: 2026-11-30 12:31:00 +0900
 categories: [tech]
-tags: [vLLM, LLM서빙, Docker, Kubernetes, GPU]
+tags: [LLM 서빙, GPU·인프라]
+series: vLLM 서빙
+series_order: 2
 description: "vLLM 내부에서 요청이 처리되는 흐름을 보고, Docker와 Kubernetes 위에 vLLM을 띄워 OpenAI 호환 API로 검증하는 과정까지 정리합니다."
 ---
-
-> 시리즈: [1편 프로덕션 LLM 서빙 아키텍처 이해]({% post_url 2026-11-30-vllm-serving-01-production-architecture %}) → **2편 기초와 실행 환경** → 3편 GPU 가상화와 배포 → 4편 처리량과 지연 시간 → 5편 메모리와 비용 → 6편 운영
 
 ## 왜 지금 이 이야기인가
 

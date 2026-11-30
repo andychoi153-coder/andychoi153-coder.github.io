@@ -2,11 +2,11 @@
 title: "vLLM으로 LLM 서빙하기 5편: KV 캐시, 오프로딩, 양자화, 그리고 비용 대비 성능"
 date: 2026-11-30 12:34:00 +0900
 categories: [tech]
-tags: [vLLM, LLM서빙, KV캐시, 양자화, 비용최적화]
+tags: [성능·비용, LLM 서빙]
+series: vLLM 서빙
+series_order: 5
 description: "동시 처리 수를 결정하는 KV 캐시의 구조, 캐시를 GPU 밖으로 넓히는 오프로딩, 모델 메모리를 줄이는 양자화, 그리고 이 모든 것을 토큰당 비용으로 환산하는 법을 정리합니다."
 ---
-
-> 시리즈: [1편]({% post_url 2026-11-30-vllm-serving-01-production-architecture %}) → [2편]({% post_url 2026-11-30-vllm-serving-02-foundation %}) → [3편]({% post_url 2026-11-30-vllm-serving-03-gpu-virtualization %}) → [4편 처리량과 지연 시간]({% post_url 2026-11-30-vllm-serving-04-prefill-decode-batching %}) → **5편 메모리와 비용** → 6편 운영
 
 ## 왜 지금 이 이야기인가
 

@@ -1,0 +1,24 @@
+# 태그 탭에 보이는 묶음과 순서. 새 글에는 이 목록의 태그만 1~3개 붙이세요.
+# 새 태그가 필요하면 여기에 먼저 추가합니다.
+- group: 기술
+  tags:
+    - name: LLM 서빙
+      desc: vLLM, 배칭, Prefill·Decode
+    - name: GPU·인프라
+      desc: Docker, Kubernetes, GPU 가상화
+    - name: 성능·비용
+      desc: 튜닝, KV 캐시, 양자화, 토큰당 비용
+    - name: 운영
+      desc: 부하 테스트, 모니터링, 안정성
+- group: 경제
+  tags:
+    - name: AI 인프라
+      desc: 데이터센터, 하이퍼스케일러, 네오클라우드
+    - name: 반도체·전력
+      desc: AI 칩, 전력 수요
+    - name: 토큰 이코노믹스
+      desc: 토큰의 가격과 원가
+- group: 기타
+  tags:
+    - name: 블로그
+      desc: 블로그 운영 이야기

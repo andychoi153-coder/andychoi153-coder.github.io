@@ -2,7 +2,9 @@
 title: "vLLM으로 LLM 서빙하기 1편: 프로덕션 LLM 서빙 아키텍처 이해"
 date: 2026-11-30 12:30:00 +0900
 categories: [tech]
-tags: [vLLM, LLM서빙, GPU, 인프라, 비용최적화]
+tags: [LLM 서빙, 성능·비용]
+series: vLLM 서빙
+series_order: 1
 description: "LLM을 API로 서비스할 때 왜 별도의 서빙 엔진이 필요한지, 프로덕션 서빙 아키텍처가 어떤 층으로 이루어지는지 정리합니다."
 ---
 

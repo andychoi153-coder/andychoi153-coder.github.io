@@ -3,7 +3,9 @@
 title: "글 제목"
 date: 2026-01-01 09:00:00 +0900
 categories: [tech]          # tech 또는 economy 중 하나
-tags: [태그1, 태그2]
+tags: [LLM 서빙]           # _data/tags.yml 목록에서 1~3개
+# series: vLLM 서빙        # 시리즈 글이면 주석 해제
+# series_order: 7
 description: "검색·공유 미리보기에 쓰일 한 줄 요약"
 ---
 
