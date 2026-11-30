@@ -1,5 +1,5 @@
 # ── 사이트 기본 정보 (TODO: 본인 정보로 바꾸세요) ─────────────
-title: "daebok의 기술·경제 노트"        # [추측] 블로그 이름
+title: "daebok의 블로그"
 description: "기술과 경제의 화두를 정리하는 개인 블로그"
 author:
   name: daebok
@@ -32,6 +32,7 @@ header_pages:
 minima:
   social_links:
     github: andychoi153-coder
+    linkedin: daebok-choi
 
 # 모든 글의 기본값
 defaults:
