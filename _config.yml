@@ -1,0 +1,48 @@
+# ── 사이트 기본 정보 (TODO: 본인 정보로 바꾸세요) ─────────────
+title: "daebok의 기술·경제 노트"        # [추측] 블로그 이름
+description: "기술과 경제의 화두를 정리하는 개인 블로그"
+author:
+  name: daebok
+  email: ""                              # 공개하고 싶을 때만 입력
+url: "https://andychoi153-coder.github.io"      
+baseurl: ""                              # andychoi153-coder.github.io 저장소면 빈 값 유지
+lang: ko-KR
+timezone: Asia/Seoul
+
+# ── 테마 / 플러그인 (GitHub Pages 기본 지원 목록만 사용) ──────
+theme: minima
+plugins:
+  - jekyll-feed
+  - jekyll-seo-tag
+  - jekyll-sitemap
+
+markdown: kramdown
+kramdown:
+  input: GFM
+permalink: /:categories/:year/:month/:day/:title/
+
+# ── 상단 메뉴 순서 ───────────────────────────────────────────
+header_pages:
+  - categories/tech.md
+  - categories/economy.md
+  - tags.md
+  - about.md
+
+# minima 소셜 링크 (선택)
+minima:
+  social_links:
+    github: andychoi153-coder
+
+# 모든 글의 기본값
+defaults:
+  - scope: { path: "", type: posts }
+    values:
+      layout: post
+      comments: false
+
+exclude:
+  - README.md
+  - DEPLOY.md
+  - Gemfile
+  - Gemfile.lock
+  - vendor
