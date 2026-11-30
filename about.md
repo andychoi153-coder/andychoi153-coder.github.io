@@ -17,3 +17,4 @@ permalink: /about/
 ## 연락
 - LinkedIn: [daebok-choi](https://www.linkedin.com/in/daebok-choi)
 - GitHub: [andychoi153-coder](https://github.com/andychoi153-coder)
+- Google Scholar: [DaeBok Choi](https://scholar.google.com/citations?user=B54fgNAAAAAJ&hl=ko)
