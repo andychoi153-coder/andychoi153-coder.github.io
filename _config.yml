@@ -1,9 +1,8 @@
-# ── 사이트 기본 정보 (TODO: 본인 정보로 바꾸세요) ─────────────
+# ── 사이트 기본 정보 ─────────────
 title: "daebok의 블로그"
 description: "기술과 경제의 화두를 정리하는 개인 블로그"
-author:
-  name: daebok
-  email: ""                              # 공개하고 싶을 때만 입력
+author: daebok
+email: andychoi153@gmail.com
 url: "https://andychoi153-coder.github.io"      
 baseurl: ""                              # andychoi153-coder.github.io 저장소면 빈 값 유지
 lang: ko-KR
