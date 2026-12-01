@@ -10,6 +10,8 @@
       desc: 튜닝, KV 캐시, 양자화, 토큰당 비용
     - name: 운영
       desc: 부하 테스트, 모니터링, 안정성
+    - name: FDE·AX
+      desc: FDE 직무, AI 전환(AX), 일하는 방식
 - group: 경제
   tags:
     - name: AI 인프라
