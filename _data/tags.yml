@@ -22,6 +22,8 @@
       desc: 기준금리, 물가, 집값, 가계대출
     - name: 투자
       desc: 매매 전략, 장기 보유, AI 트레이딩
+    - name: 일자리·임금
+      desc: AI와 고용, 임금, 생산성
 - group: 기타
   tags:
     - name: 블로그
