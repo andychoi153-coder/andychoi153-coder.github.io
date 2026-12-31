@@ -10,15 +10,18 @@ permalink: /cv/
 
 [andychoi153@gmail.com](mailto:andychoi153@gmail.com) · [LinkedIn](https://www.linkedin.com/in/daebok-choi) · [GitHub](https://github.com/andychoi153-coder) · [Google Scholar](https://scholar.google.com/citations?user=B54fgNAAAAAJ&hl=ko) · [Blog](https://andychoi153-coder.github.io)
 
-Forward Deployed Engineer who takes AI products all the way into customer environments and owns the problem until it is solved. Eight years across ad-tech backend, data science, ML engineering, cloud support at AWS, and founding an LLM startup, now deploying LLM/VLM serving on Rebellions NPUs at customer sites, including air-gapped networks. Comfortable working across the blurry line between consultant, engineer and PM: defining the customer's real problem, making the product run under their hardware, budget and security constraints, and feeding what I learn back into the core product.
+Customer-facing AI engineer with eight years across ad-tech backend, data science on Google Cloud, ML engineering, AWS cloud support and founding an LLM startup. At Rebellions I take generative AI from evaluation to production inside enterprise environments, including air-gapped networks: serving LLM/VLM models, building an LLM/VLM API playground for customers to prototype on, and adding the audit logging and prompt logging enterprises need to trust AI in production. I combine hands-on prototyping and demos with technical consulting for engineers and decision makers, and feed what I learn from the field back into the product. Fluent in Korean and English.
 
 ## Core strengths
+
+- **Enterprise generative AI integration**: LLM/VLM API-based application prototyping, customer demos and workshops, secure deployment into customer networks
+- **AI observability & governance**: audit logging and prompt logging for LLM APIs, request tracing for debugging and evaluation
 
 - **LLM serving & optimization**: vLLM-based serving, prefill/decode and continuous batching, KV cache sizing, quantization (8-bit, 4-bit / MXFP4) with accuracy–latency trade-off measurement
 - **Field deployment**: air-gapped installation and updates, customer security and approval processes, on-site validation checklists and automated checks
 - **Model enablement**: prioritizing which new models to bring up, re-benchmarking candidates on each customer's own metrics
-- **Customer-facing engineering**: technical consulting, launch event support, PoC-to-product feedback loops
-- **Platform**: Kubernetes, Docker, Argo CD, AWS (EKS, MSK, Kinesis, Redshift, OpenSearch), Kafka, Flink, MLflow, Airflow
+- **Customer-facing engineering**: technical consulting, launch event support, executive and engineer presentations, PoC-to-product feedback loops
+- **Cloud & platform**: Google Cloud (BigQuery, Cloud Composer, Kubeflow Pipelines, Vertex AI Workbench), AWS (EKS, MSK, Kinesis, Redshift, OpenSearch), Kubernetes, Docker, Argo CD, Kafka, Flink, MLflow, Airflow
 
 ## Experience
 
@@ -26,6 +29,8 @@ Forward Deployed Engineer who takes AI products all the way into customer enviro
 **AI Deployed Engineer (FDE)** · Jan 2026 – Present
 
 - Deploy and operate LLM/VLM serving on Rebellions NPU cards in customer environments, owning the work from problem definition through installation, validation and operation.
+- Built an **LLM/VLM API playground** so customers can try models through the serving API before committing to an integration; re-implemented application patterns from my earlier work (RAG, document and image understanding, classification) on top of the LLM/VLM API as reference examples for customer prototypes.
+- Implemented **audit logging and prompt logging** for the LLM API: recorded who called which model, when and with what settings, and captured prompts and responses so customers can trace issues, evaluate output quality and meet internal compliance and security review.
 - Delivered deployments into **air-gapped (closed) networks**: packaged dependencies, models and packages outside so the setup is reproducible; designed the transfer to fit each customer's security policy and approval process instead of working around it; cut on-site time with installation checklists and automated checks; ran incremental, small-diff updates with the scope of shareable diagnostics agreed in advance.
 - Fit large models into a **single card's memory budget**: calculated weight and runtime memory, chose between quantization, smaller models and input-length limits, measured latency and capacity before and after under identical conditions, and adopted a change only when accuracy on the customer's own evaluation set stayed within tolerance.
 - Prioritized **model enablement** (bringing new models up on our card and software stack) by customer demand, market demand (Hugging Face Hub usage) and enablement difficulty, such as new operators or attention variants; re-measured public leaderboard candidates against each customer's metrics (charts and layout, tables and formatting, code and terminal agents), since the best model differs by customer.
@@ -55,7 +60,8 @@ Forward Deployed Engineer who takes AI products all the way into customer enviro
 ### HyperConnect (Match Group) · Seoul, South Korea
 **Data Scientist** · Sep 2019 – Nov 2021
 
-- Architected an ML promotion-targeting system on Kubernetes, Airflow and MLflow; built stratified-sampling A/B testing.
+- Ran the data science stack entirely on **Google Cloud**: analytics and feature data in BigQuery, pipeline orchestration on Cloud Composer (managed Airflow), model training pipelines on Kubeflow, and experimentation in Vertex AI Workbench.
+- Architected an ML promotion-targeting system on Kubernetes (GKE), Airflow and MLflow; built stratified-sampling A/B testing.
 - Built an LSTM buying-user classifier (AUROC 0.87) that lifted sales 14% in non-buyer segments; contextual-bandit promotion personalization; sales forecasting (Prophet + LSTM ensemble).
 - Modeled Azar user engagement (HMM) and matching-network formation (Barabási–Albert); built dynamic pricing to balance matching by time and country.
 
@@ -82,4 +88,4 @@ Forward Deployed Engineer who takes AI products all the way into customer enviro
 
 ## Skills & languages
 
-Python, SQL, C#, PyTorch/TensorFlow, scikit-learn, vLLM, Kubernetes, Docker, Argo CD, Kafka, Flink, Redis, AWS, GCP, MLflow, Airflow · English (professional working proficiency), Korean (native)
+Python, SQL, C#, PyTorch/TensorFlow, scikit-learn, vLLM, LangChain, RAG, Google Cloud (BigQuery, Cloud Composer, Kubeflow, Vertex AI Workbench, GKE), AWS, Kubernetes, Docker, Argo CD, Kafka, Flink, Redis, MLflow, Airflow · English (professional working proficiency), Korean (native)
